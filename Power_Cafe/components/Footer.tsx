@@ -5,7 +5,7 @@ export function Footer() {
         کافه ورزشی
       </p>
       <p className="text-gray-400 text-xs sm:text-sm" dir="ltr">
-        +98 912 345 6789
+        +98 9338362917
       </p>
     </footer>
   );
