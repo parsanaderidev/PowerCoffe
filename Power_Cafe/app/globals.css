@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-black text-white min-h-screen antialiased overflow-x-hidden;
+}
+
+.golden-text {
+  background-image: linear-gradient(135deg, #D4AF37 0%, #F4E4A6 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+  background-clip: text;
+}
